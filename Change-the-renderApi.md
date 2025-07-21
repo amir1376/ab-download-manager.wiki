@@ -14,7 +14,7 @@ possible values for are
 
 For example 
 ```
-SKIKO_RENDER_API=SOFTWARE_FAST
+SKIKO_RENDER_API=SOFTWARE
 ```
 
 After setting the variable, make sure the app is fully closed before launching it again.
