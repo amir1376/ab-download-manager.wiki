@@ -15,6 +15,8 @@ bash <(curl -fsSL https://raw.githubusercontent.com/amir1376/ab-download-manager
 
 ### Manual uninstall
 
-if you installed the app manually (the `.zip` or `tar.gz` file) after you deleted the app folder, delete the following folder(s) too
+if you installed the app manually (the `.zip` or `tar.gz` file) after you deleted the app folder, delete the following file(s)/folder(s) too.
 
-- `~/.abdm`
+- `~/.abdm` (app's config/cache directory)
+- `~/.config/autostart/com.abdownloadmanager.desktop` (start on boot file)
+- `~/.local/share/applications/com.abdownloadmanager.desktop` (desktop entry file)
