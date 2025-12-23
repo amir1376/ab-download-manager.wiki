@@ -13,6 +13,14 @@ if you used the installation script for Linux you can perform below command to u
 bash <(curl -fsSL https://raw.githubusercontent.com/amir1376/ab-download-manager/master/scripts/uninstall.sh)
 ```
 
+### Homebrew (macOS & Linux)
+
+if you installed app using Homebrew you can perform below command to uninstall it
+
+```bash
+brew uninstall --cask --zap ab-download-manager && brew untap amir1376/tap
+```
+
 ### Manual uninstall
 
 if you installed the app manually (the `.zip` or `tar.gz` file) after you deleted the app folder, delete the following file(s)/folder(s) too.
