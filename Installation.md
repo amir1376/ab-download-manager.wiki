@@ -28,3 +28,9 @@ winget install amir1376.ABDownloadManager
 ```bash
 scoop install extras/abdownloadmanager
 ```
+
+#### Homebrew (for macOS & Linux)
+
+```bash
+brew tap amir1376/tap && brew install --cask ab-download-manager
+```
